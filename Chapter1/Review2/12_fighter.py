@@ -27,3 +27,6 @@ if __name__ == '__main__':
 
     # 二代战机出场
     object_play(my_adv_hero_fighter, my_enemy_fighter)
+
+
+# 多态的好处：在不改变框架代码的情况下，通过多态语法轻松实现模块和模块之间的解耦合，实现了软件系统的可拓展。
