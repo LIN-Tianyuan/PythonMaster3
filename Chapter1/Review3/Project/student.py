@@ -12,3 +12,4 @@ class Student(object):
 if __name__ == "__main__":
     s = Student("Alex", 18, "男", "10086", "工程师")
     print(s)
+    print(s.__dict__)
